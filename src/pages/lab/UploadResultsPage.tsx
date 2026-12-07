@@ -85,7 +85,7 @@ export default function UploadResultsPage() {
       setUploadProgress(0);
       
       try {
-        const uploadRes = await uploadApi.uploadFile(file, (progressEvent) => {
+        const uploadRes = await uploadApi.uploadReport(file, (progressEvent) => {
           if (progressEvent.total) {
             const percentCompleted = Math.round((progressEvent.loaded * 100) / progressEvent.total);
             setUploadProgress(percentCompleted);
@@ -96,7 +96,7 @@ export default function UploadResultsPage() {
         setIsUploading(false);
         toast.success("Document uploaded to storage");
       } catch (err: any) {
-        toast.error(err.response?.data?.message || "Failed to upload file");
+        toast.error(err.response?.data?.message || err.message || "Failed to upload file");
         setSelectedFile(null);
         setIsUploading(false);
       }
@@ -217,7 +217,7 @@ export default function UploadResultsPage() {
                 <>
                   <Upload className="h-8 w-8 text-muted-foreground" />
                   <p className="font-medium text-foreground">Click to browse or upload report file</p>
-                  <p className="text-sm text-muted-foreground">PDF or Image · Max 50MB</p>
+                  <p className="text-sm text-muted-foreground">PDF or Image · Max 2MB</p>
                 </>
               )}
             </div>
