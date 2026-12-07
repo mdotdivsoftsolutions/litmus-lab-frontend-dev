@@ -10,7 +10,6 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Checkbox } from "@/components/ui/checkbox";
 import { ArrowLeft, Package as PackageIcon, PackagePlus, Library, Tag, IndianRupee } from "lucide-react";
 import { toast } from "sonner";
-import { cn } from "@/lib/utils";
 import { labApi } from "@/lib/api/lab";
 
 export default function LabPackageFormPage() {

@@ -10,7 +10,8 @@ interface LoginPageProps {
   role?: "admin" | "lab";
 }
 
-export default function LoginPage({ role = "lab" }: LoginPageProps) {
+// `role` is accepted for route compatibility; the lab portal only signs in lab users.
+export default function LoginPage(_props: LoginPageProps) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);

@@ -4,12 +4,11 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Switch } from "@/components/ui/switch";
 import { Badge } from "@/components/ui/badge";
 import { 
   Building2, MapPin, Phone, Mail, Award, ShieldCheck, 
   Upload, Loader2, CheckCircle2, FileText, 
-  Settings2, ExternalLink, Edit3, X, Eye
+  Settings2, ExternalLink, Edit3, X
 } from "lucide-react";
 import { labApi } from "@/lib/api/lab";
 import { uploadApi } from "@/lib/api/uploadApi";
@@ -78,11 +77,6 @@ export default function LabProfilePage() {
     } else {
       setFormData((prev: any) => ({ ...prev, [name]: value }));
     }
-  };
-
-  const handleSwitchChange = (name: string, checked: boolean) => {
-    if (!isEditing) return;
-    setFormData((prev: any) => ({ ...prev, [name]: checked }));
   };
 
   const handleCertUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {

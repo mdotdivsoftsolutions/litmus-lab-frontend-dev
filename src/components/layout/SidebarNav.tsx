@@ -2,11 +2,11 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { cn } from "@/lib/utils";
-import { 
-  LayoutDashboard, Package, FlaskConical, BookOpen, CreditCard, FileText, FolderOpen, UserCircle,
-  Users, Building2, ClipboardList, Grid3X3, ShoppingBag, TestTubes, BarChart3, FileCheck,
-  Upload, DollarSign, CalendarDays, X, Flame, ChevronLeft, ChevronRight, MessageSquareQuote, CheckSquare,
-  ChevronUp, Settings, LogOut
+import {
+  LayoutDashboard, Package, UserCircle,
+  Users, ClipboardList, TestTubes,
+  CalendarDays, X, ChevronLeft, ChevronRight,
+  ChevronUp, LogOut
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
@@ -32,7 +32,7 @@ const navItems = [
   { label: "Profile", icon: UserCircle, href: "/lab/profile" },
 ];
 
-export function SidebarNav({ portal, open, onClose, user, onLogoutClick }: SidebarNavProps) {
+export function SidebarNav({ open, onClose, user, onLogoutClick }: SidebarNavProps) {
   const location = useLocation();
   const [collapsed, setCollapsed] = useState(false);
   const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);

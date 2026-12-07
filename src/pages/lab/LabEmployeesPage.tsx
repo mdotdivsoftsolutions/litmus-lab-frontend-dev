@@ -1,7 +1,7 @@
 import { useState, useRef } from "react";
 import { 
-  Users, Plus, Upload, Loader2, User, Trash2, Mail, Edit, 
-  Phone, ShieldCheck, UserPlus, Camera, X, CheckCircle2, Shield
+  Users, Loader2, User, Trash2, Mail, Edit, 
+  Phone, ShieldCheck, UserPlus, Camera, X, CheckCircle2
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

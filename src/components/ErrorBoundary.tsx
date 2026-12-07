@@ -41,7 +41,7 @@ export class ErrorBoundary extends React.Component<Props, State> {
           >
             Refresh Page
           </Button>
-          {process.env.NODE_ENV === 'development' && this.state.error && (
+          {import.meta.env.DEV && this.state.error && (
              <pre className="mt-8 p-4 bg-red-50/50 text-red-800 text-left rounded-xl text-xs overflow-auto max-w-full w-full">
                 {this.state.error.message}
              </pre>
