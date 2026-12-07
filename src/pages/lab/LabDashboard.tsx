@@ -14,8 +14,7 @@ import {
   AlertCircle, 
   Calendar, 
   RefreshCw,
-  FileCheck2,
-  Clock
+  FileCheck2
 } from "lucide-react";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import { labApi } from "@/lib/api/lab";

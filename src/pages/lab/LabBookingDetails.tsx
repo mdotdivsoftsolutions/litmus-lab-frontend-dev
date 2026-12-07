@@ -9,8 +9,7 @@ import {
   MapPin, 
   Phone, 
   User, 
-  FileText, 
-  Loader2,
+  FileText,
   Truck
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
